@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dados locais do projeto F1
+*.zip
+dados/*.csv
+
+# Arquivos de ambiente
+.env
+.env.*
